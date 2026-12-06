@@ -101,7 +101,7 @@ const auth = firebase.auth();
 auth.languageCode = "en";
 
 let confirmationResult = null;
-let recaptchaVerifier = null;
+var recaptchaVerifier = null;
 
 function showMessage(message, color) {
   const box = document.getElementById("message");
